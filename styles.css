@@ -205,7 +205,7 @@ a {
 }
 
 .welcome-aside {
-    background: var(--ink);
+    background: var(--slate);
     color: white;
     padding: 65px 4vw;
     position: relative
